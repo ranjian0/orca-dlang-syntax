@@ -2650,7 +2650,15 @@
     "identifier": {
       "patterns": [
         {
-          "match": "\\b((\\.\\s*)?[_\\w][_\\d\\w]*)(\\s*\\.\\s*[_\\w][_\\d\\w]*)*\\b",
+          "match": "\\b[A-Z][A-Z0-9_]*[A-Z0-9_]\\b",
+          "name": "constant.other.caps.d"
+        },
+        {
+          "match": "\\b[A-Z][a-zA-Z0-9_]*\\b",
+          "name": "entity.name.type.d"
+        },
+        {
+          "match": "\\b[_\\w][_\\d\\w]*\\b",
           "name": "variable.d"
         }
       ]
