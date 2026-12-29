@@ -1384,8 +1384,8 @@
     "function-prelude": {
       "patterns": [
         {
-          "match": "(?!typeof|typeid)((\\.\\s*)?[_\\w][_\\d\\w]*)(\\s*\\.\\s*[_\\w][_\\d\\w]*)*\\s*(?=\\()",
-          "name": "entity.name.function.d"
+          "match": "(?!typeof|typeid)((\\.\\s*)?[_\\w][_\\d\\w]*)(\\s*\\.\\s*[_\\w][_\\d\\w]*)*(\\s*!\\s*(?:\\([^()]*\\)|[_\\w][_\\w.]*)\\s*)?\\s*(?=\\()",
+          "name": "variable.parameter.function.d"
         }
       ]
     },
