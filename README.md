@@ -31,6 +31,16 @@ Adaptations for Orca's validator:
 
 See [`syntaxes/d-LICENSE.txt`](syntaxes/d-LICENSE.txt) for upstream MIT notices.
 
+## Highlighting behavior (v1.1.0)
+
+Orca renders plugin grammars by mapping TextMate scopes to a fixed set of token categories, so scopes are chosen to land in the categories Orca's themes actually style:
+
+- **Identifiers are tiered**: `SCREAMING_CASE` → `constant.other.caps.d` (bright blue), `PascalCase` → `entity.name.type.d` (teal), everything else → `variable.d` (default foreground). The identifier rule matches single segments, so members after `.` are tiered individually.
+- **Control keywords** (`if`, `foreach`, `switch`, `return`, `import`, …) emit `keyword.control.*` and render in the control-flow (pink) family consistently, including at declaration positions the statement rules don't cover.
+- **Built-in types** (`int`, `uint`, `void`, `char`, `string`, `size_t`, …) emit `support.type.*` and render in the type (teal) family, matching TS primitives. `auto` and type constructors (`const`, `immutable`, `inout`, `shared`) stay in the keyword family.
+- **Function names and calls** emit `entity.name.function.d` (yellow), carried over from upstream's `#function-prelude`.
+- PascalCase enum members render as types; lowercase locals, fields, and parameters keep the default foreground — Orca's `identifier` category has no themed selector in any theme path, which a TextMate grammar cannot work around.
+
 ## Development
 
 ```bash
