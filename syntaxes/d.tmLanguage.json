@@ -49,12 +49,12 @@
     "base-type": {
       "patterns": [
         {
-          "match": "\\b(auto|bool|byte|ubyte|short|ushort|int|uint|long|ulong|char|wchar|dchar|float|double|real|ifloat|idouble|ireal|cfloat|cdouble|creal|void|noreturn)\\b",
-          "name": "storage.type.basic-type.d"
+          "match": "\\b(bool|byte|ubyte|short|ushort|int|uint|long|ulong|char|wchar|dchar|float|double|real|ifloat|idouble|ireal|cfloat|cdouble|creal|void|noreturn)\\b",
+          "name": "support.type.basic-type.d"
         },
         {
           "match": "\\b(string|wstring|dstring|size_t|ptrdiff_t)\\b(?!\\s*=)",
-          "name": "storage.type.basic-type.d"
+          "name": "support.type.basic-type.d"
         }
       ]
     },
@@ -2099,10 +2099,10 @@
           "end": ";",
           "beginCaptures": {
             "1": {
-              "name": "keyword.package.import.d"
+              "name": "keyword.control.import.d"
             },
             "2": {
-              "name": "keyword.package.import.d"
+              "name": "keyword.control.import.d"
             }
           },
           "endCaptures": {
@@ -2650,7 +2650,15 @@
     "identifier": {
       "patterns": [
         {
-          "match": "\\b((\\.\\s*)?[_\\w][_\\d\\w]*)(\\s*\\.\\s*[_\\w][_\\d\\w]*)*\\b",
+          "match": "\\b[A-Z][A-Z0-9_]*[A-Z0-9_]\\b",
+          "name": "constant.other.caps.d"
+        },
+        {
+          "match": "\\b[A-Z][a-zA-Z0-9_]*\\b",
+          "name": "entity.name.type.d"
+        },
+        {
+          "match": "\\b[_\\w][_\\d\\w]*\\b",
           "name": "variable.d"
         }
       ]
@@ -2826,7 +2834,7 @@
         },
         {
           "match": "\\bbreak\\b",
-          "name": "keyword.token.break.d"
+          "name": "keyword.control.break.d"
         },
         {
           "match": "\\bbyte\\b",
@@ -2834,7 +2842,7 @@
         },
         {
           "match": "\\bcase\\b",
-          "name": "keyword.token.case.d"
+          "name": "keyword.control.case.d"
         },
         {
           "match": "\\bcast\\b",
@@ -2842,7 +2850,7 @@
         },
         {
           "match": "\\bcatch\\b",
-          "name": "keyword.token.catch.d"
+          "name": "keyword.control.catch.d"
         },
         {
           "match": "\\bcdouble\\b",
@@ -2870,7 +2878,7 @@
         },
         {
           "match": "\\bcontinue\\b",
-          "name": "keyword.token.continue.d"
+          "name": "keyword.control.continue.d"
         },
         {
           "match": "\\bcreal\\b",
@@ -2886,7 +2894,7 @@
         },
         {
           "match": "\\bdefault\\b",
-          "name": "keyword.token.default.d"
+          "name": "keyword.control.default.d"
         },
         {
           "match": "\\bdelegate\\b",
@@ -2902,7 +2910,7 @@
         },
         {
           "match": "\\bdo\\b",
-          "name": "keyword.token.do.d"
+          "name": "keyword.control.do.d"
         },
         {
           "match": "\\bdouble\\b",
@@ -2910,7 +2918,7 @@
         },
         {
           "match": "\\belse\\b",
-          "name": "keyword.token.else.d"
+          "name": "keyword.control.else.d"
         },
         {
           "match": "\\benum\\b",
@@ -2934,7 +2942,7 @@
         },
         {
           "match": "\\bfinally\\b",
-          "name": "keyword.token.finally.d"
+          "name": "keyword.control.finally.d"
         },
         {
           "match": "\\bfloat\\b",
@@ -2942,15 +2950,15 @@
         },
         {
           "match": "\\bfor\\b",
-          "name": "keyword.token.for.d"
+          "name": "keyword.control.for.d"
         },
         {
           "match": "\\bforeach\\b",
-          "name": "keyword.token.foreach.d"
+          "name": "keyword.control.foreach.d"
         },
         {
           "match": "\\bforeach_reverse\\b",
-          "name": "keyword.token.foreach_reverse.d"
+          "name": "keyword.control.foreach_reverse.d"
         },
         {
           "match": "\\bfunction\\b",
@@ -2958,7 +2966,7 @@
         },
         {
           "match": "\\bgoto\\b",
-          "name": "keyword.token.goto.d"
+          "name": "keyword.control.goto.d"
         },
         {
           "match": "\\bidouble\\b",
@@ -2966,7 +2974,7 @@
         },
         {
           "match": "\\bif\\b",
-          "name": "keyword.token.if.d"
+          "name": "keyword.control.if.d"
         },
         {
           "match": "\\bifloat\\b",
@@ -2978,7 +2986,7 @@
         },
         {
           "match": "\\bimport\\b",
-          "name": "keyword.token.import.d"
+          "name": "keyword.control.import.d"
         },
         {
           "match": "\\bin\\b",
@@ -3082,7 +3090,7 @@
         },
         {
           "match": "\\breturn\\b",
-          "name": "keyword.token.return.d"
+          "name": "keyword.control.return.d"
         },
         {
           "match": "\\bscope\\b",
@@ -3110,7 +3118,7 @@
         },
         {
           "match": "\\bswitch\\b",
-          "name": "keyword.token.switch.d"
+          "name": "keyword.control.switch.d"
         },
         {
           "match": "\\bsynchronized\\b",
@@ -3126,7 +3134,7 @@
         },
         {
           "match": "\\bthrow\\b",
-          "name": "keyword.token.throw.d"
+          "name": "keyword.control.throw.d"
         },
         {
           "match": "\\btrue\\b",
@@ -3134,7 +3142,7 @@
         },
         {
           "match": "\\btry\\b",
-          "name": "keyword.token.try.d"
+          "name": "keyword.control.try.d"
         },
         {
           "match": "\\btypedef\\b",
@@ -3194,11 +3202,11 @@
         },
         {
           "match": "\\bwhile\\b",
-          "name": "keyword.token.while.d"
+          "name": "keyword.control.while.d"
         },
         {
           "match": "\\bwith\\b",
-          "name": "keyword.token.with.d"
+          "name": "keyword.control.with.d"
         },
         {
           "match": "\\b__FILE__\\b",
