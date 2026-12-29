@@ -15,10 +15,10 @@ This is a content-only (`execution: "data"`) plugin—it runs no code and asks f
 In Orca, install from GitHub:
 
 ```bash
-orca plugin install ranjian0/dlang-syntax
+orca plugin install ranjian0/orca-dlang-syntax
 ```
 
-Or via **Settings → Plugins** by adding `ranjian0/dlang-syntax`.
+Or via **Settings → Plugins** by adding `ranjian0/orca-dlang-syntax`.
 
 ## Upstream grammar & attribution
 

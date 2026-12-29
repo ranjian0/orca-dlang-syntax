@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "dlang-syntax",
   "name": "D Language Syntax",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "execution": "data",
   "description": "Syntax highlighting, comment toggling, and bracket matching for D (.d, .di, .dpp, .d++) files, using the TextMate grammar from Pure-D/code-d.",
   "author": {
@@ -10,7 +10,7 @@
     "url": "https://github.com/ranjian0"
   },
   "license": "MIT",
-  "repository": "https://github.com/ranjian0/dlang-syntax",
+  "repository": "https://github.com/ranjian0/orca-dlang-syntax",
   "engines": {
     "orca": ">=1.4.246"
   },
